@@ -1,0 +1,76 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Environment / secrets
+.env
+.envrc
+.streamlit/secrets.toml
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Testing / coverage
+.coverage
+.coverage.*
+.pytest_cache/
+htmlcov/
+
+# Model files
+*.pt
+*.pth
+*.h5
+*.keras
+*.pkl
+
+# YOLO training outputs
+runs/
+
+# Large archives
+*.zip
+*.rar
+*.7z
+
+# Dataset (optional, usually too large)
+dataset/
+
+# Generated outputs
+yolo_output*.jpg
+preprocessed*.jpg
+cnn_*.png
+confusion_matrix*.png
+
+# Temporary files
+tempCodeRunnerFile.py
+
+# Torch / Tensorflow temp files
+*.dll
+*.so
+
+# Optional sample images (remove if you want to upload samples)
+# test_images/
